@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "6bdb60f4-4508-4095-8240-348618550e88",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "6bdb60f4-4508-4095-8240-348618550e88",
+    "description": "",
+    "datastoreType": "Internal",
+    "workspaceId": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "resourceId": "6bdb60f4-4508-4095-8240-348618550e88",
+    "name": "datatest"
+  }
+}

@@ -47,7 +47,7 @@
           "slots": {},
           "options": {
             "value": {
-              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022e4qet\u0022,\u0022text\u0022:\u0022hei\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{}}],\u0022entityMap\u0022:{}}",
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022e4qet\u0022,\u0022text\u0022:\u0022hei var\u200B\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[{\u0022offset\u0022:4,\u0022length\u0022:3,\u0022key\u0022:0}],\u0022data\u0022:{}}],\u0022entityMap\u0022:{\u00220\u0022:{\u0022type\u0022:\u0022DATACHIP\u0022,\u0022mutability\u0022:\u0022IMMUTABLE\u0022,\u0022data\u0022:{\u0022datachip\u0022:{\u0022type\u0022:\u0022dataStore\u0022,\u0022dataStoreId\u0022:\u00226bdb60f4-4508-4095-8240-348618550e88\u0022,\u0022variable\u0022:\u0022var\u0022,\u0022subscribeToChanges\u0022:true}}}}}",
               "fonts": []
             },
             "maxWidth": "",

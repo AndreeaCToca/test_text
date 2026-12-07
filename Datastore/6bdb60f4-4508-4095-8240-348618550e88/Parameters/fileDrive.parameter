@@ -1,0 +1,7 @@
+{
+  "datastoreId": "6bdb60f4-4508-4095-8240-348618550e88",
+  "uuid": "01a25072-1199-7377-bdcb-f0892958f506",
+  "key": "fileDrive",
+  "type": "FilesLocator",
+  "value": "{\u0022type\u0022:\u0022ObjectStore\u0022}"
+}

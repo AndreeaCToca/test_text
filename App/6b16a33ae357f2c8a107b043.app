@@ -20,7 +20,16 @@
         "parameters": []
       }
     ],
-    "dependencies": [],
+    "dependencies": [
+      {
+        "entityId": "6bdb60f4-4508-4095-8240-348618550e88",
+        "type": "datastore",
+        "meta": {
+          "projectId": null,
+          "datastoreType": "Internal"
+        }
+      }
+    ],
     "parameters": [
       {
         "key": "viewportMigration",
