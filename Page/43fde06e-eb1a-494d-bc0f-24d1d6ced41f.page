@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "id": "43fde06e-eb1a-494d-bc0f-24d1d6ced41f",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "pageId": "43fde06e-eb1a-494d-bc0f-24d1d6ced41f",
+    "dashBoardId": "6b16a33ae357f2c8a107b043",
+    "title": "Home",
+    "layout": {
+      "version": "2",
+      "rootComponentId": "7c5b98db-149a-4b6a-acaa-56ad428b06a5",
+      "components": {
+        "7c5b98db-149a-4b6a-acaa-56ad428b06a5": {
+          "definitionId": "@tocabot/app/page-root",
+          "id": "7c5b98db-149a-4b6a-acaa-56ad428b06a5",
+          "options": {},
+          "slots": {
+            "root": [
+              "2157c7f0-0931-4948-a2cd-aea61f2b86fb"
+            ]
+          },
+          "classes": {
+            "root": []
+          }
+        },
+        "2157c7f0-0931-4948-a2cd-aea61f2b86fb": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "2157c7f0-0931-4948-a2cd-aea61f2b86fb",
+          "name": "Flex Layout_tGAx",
+          "slots": {
+            "root": [
+              "9b5b5ddf-af78-4b3c-b345-3690786bf9a5"
+            ]
+          },
+          "options": {},
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "9b5b5ddf-af78-4b3c-b345-3690786bf9a5": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "9b5b5ddf-af78-4b3c-b345-3690786bf9a5",
+          "name": "Text_aLBr",
+          "slots": {},
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022:[{\u0022key\u0022:\u0022e4qet\u0022,\u0022text\u0022:\u0022hei\u0022,\u0022type\u0022:\u0022unstyled\u0022,\u0022depth\u0022:0,\u0022inlineStyleRanges\u0022:[],\u0022entityRanges\u0022:[],\u0022data\u0022:{}}],\u0022entityMap\u0022:{}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "9b5b5ddf-af78-4b3c-b345-3690786bf9a5_setValue"
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        }
+      },
+      "viewports": {
+        "414": [],
+        "768": [],
+        "1280": [],
+        "1440": []
+      }
+    },
+    "parameters": [],
+    "deleted": false,
+    "version": "0.0.0",
+    "workspaceId": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "resourceId": "43fde06e-eb1a-494d-bc0f-24d1d6ced41f",
+    "name": "Home"
+  }
+}
