@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "accent": "#cccaeb",
+    "route": "testting_text",
+    "description": "ss",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "resourceId": "c2edf37f-975c-4131-8196-a802f079e8a2",
+    "name": "testting_text"
+  }
+}
